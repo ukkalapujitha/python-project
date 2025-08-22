@@ -1,0 +1,6 @@
+import streamlit as it
+
+st.litle("welcome to QIS")
+st.subheader(:my first python cloud app")
+
+st.success("App successfully deployed")
